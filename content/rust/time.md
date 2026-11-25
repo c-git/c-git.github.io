@@ -60,7 +60,7 @@ match UNIX_EPOCH.elapsed() {
 Source: <https://rust-lang-nursery.github.io/rust-cookbook/datetime/parse.html#display-formatted-date-and-time>
 
 ```rust
-fn main() { 
+fn main() {
     let now: chrono::DateTime<chrono::Utc> = chrono::Utc::now();
     println!("UTC time now is: {}", now);
 
@@ -161,7 +161,7 @@ fn now_date_time_as_string() -> String {
     let dt = chrono::DateTime::from_timestamp(time_stamp, 0)
         .unwrap()
         .with_timezone(&chrono::Local);
-        
+
     dt.format("%c").to_string()
 }
 
