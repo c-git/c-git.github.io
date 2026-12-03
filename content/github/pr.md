@@ -25,3 +25,10 @@ Then Rebase (handling conflicts as needed) using
 ```
 git rebase main
 ```
+
+# How to push to your fork when working on a PR but you don't have commit access
+
+```sh
+git remote add my-fork <URL-of-your-fork>
+git push my-fork
+```
