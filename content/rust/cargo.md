@@ -118,6 +118,9 @@ Example:
 [patch.crates-io]
 uuid = { path = "../path/to/uuid" }
 egui = { git = "https://github.com/emilk/egui", branch = "main" }
+# a commit by its SHA1 hash
+regex = { git = "https://github.com/rust-lang/regex.git", rev = "0c0990399270277832fbb5b91a1fa118e6f63dba" }
+
 ```
 
 Note the following:
