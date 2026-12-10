@@ -1,7 +1,7 @@
 +++
 title='Conditional Compilation'
 date=2022-11-12
-updated = 2025-04-26
+updated = 2026-12-09
 extra = { series = "Rust" }
 taxonomies = { tags = ["Rust"] }
 +++
@@ -26,6 +26,14 @@ fn example() {
 fn example() {
     println!("Debugging disabled");
 }
+
+// Use different files to back module depending on features
+#[cfg_attr(feature = "mysql", path = "db_types_mysql.rs")]
+#[cfg_attr(
+    all(not(feature = "mysql"), feature = "postgres"),
+    path = "db_types_postgres.rs"
+)]
+mod types;
 
 #[cfg_attr(target_arch = "wasm32", allow(dead_code))]
 fn not_used_in_wasm(){
